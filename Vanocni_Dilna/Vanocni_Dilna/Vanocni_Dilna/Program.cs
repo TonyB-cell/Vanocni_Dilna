@@ -17,7 +17,7 @@ class Program
     {
         Console.ForegroundColor = ConsoleColor.Green;
         Console.WriteLine("Co Ježíšek nadělí?");
-        Console.WriteLine("Pro pokračování stiskni jen enter (prázdný řádek)");
+        Console.WriteLine("Pro pokračování zadej 0");
         Console.ResetColor();
         Console.WriteLine();
         int Konec = 0;
@@ -37,9 +37,11 @@ class Program
 
     static void VypsaniDarku(List<string> Darky)
     {
+        Console.WriteLine("List darku:");
+        int cislo = 1;
         foreach (string darky in Darky)
         {
-            Console.WriteLine(darky);
+            Console.WriteLine($"{cislo}. {darky}");
         }
     }
 }
